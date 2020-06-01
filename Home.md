@@ -1,4 +1,5 @@
-# Practica2: Limpieza y analisis de datos (asignatura: Tipología y Ciclo de Vida de los Datos. UOC)
+# Práctica2: Limpieza y análisis de datos
+## asignatura: Tipología y Ciclo de Vida de los Datos. UOC
 
 El conjunto de datos que queremos analizar se ha obtenido a través de la plataforma kaggle y pertenece a un dataset libre sobre datos de los pasajeros del Titanic.
 
