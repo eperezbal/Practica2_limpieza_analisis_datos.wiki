@@ -1,6 +1,6 @@
 # Práctica2: Limpieza y análisis de datos
-<p><h3>asignatura: Tipología y Ciclo de Vida de los Datos. UOC</h3>
-
+<p><h3>Tipología y Ciclo de Vida de los Datos. UOC</h3>
+<hr>
 El conjunto de datos que queremos analizar se ha obtenido a través de la plataforma kaggle y pertenece a un dataset libre sobre datos de los pasajeros del Titanic.
 
 Una de las cuestiones que se pretende responder es saber qué tipo de pasajeros tenían más probabilidad de poder sobrevivir al hundimiento del barco, así que trataremos de predecir qué personas sobrevivieron, en base a ciertas características (o ‘features’).
